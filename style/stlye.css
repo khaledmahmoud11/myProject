@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+:root{
+    --main_color:#FF6900;
+}
+.fw_500{
+    font-weight: 500;
+}
+.fw_600{
+    font-weight: 600;
+}
+body{
+    background-color: #FFFCEA;
+}
+.main_background_color{
+    background-color: #FF6900;
+}
+.light_background_color{
+    background-color: #ffdcc3;
+}
+.bg-pink{
+    background-color: rgb(252, 220, 225);
+}
+.text_main{
+    color: #FF6900;
+}
+.text_pink{
+    color: rgb(216, 59, 85);
+}
+.img{
+    width: 30px;
+    height: 30px;
+    border: 1px solid orange;
+}
+.gradiant_logo{
+    background: linear-gradient(to top left, #FD3D2D, #FF5F00);
+}
+.gradiant_btn{
+    background: linear-gradient(to left, #E7000A, #fc7821);
+}
+.navbar-nav{
+    padding-top: 20px;
+}
+.nav-item{
+    transition: 0.3s;
+    color: #4A5565;
+    &:hover{
+        color: #FF5F00; 
+        cursor: pointer;
+    }
+}
+.navbar-toggler{
+    border: none;
+    span{
+        transition: 0.3s;
+        &:hover{
+            color: #FF5F00 !important; 
+            cursor: pointer;
+        }
+    }
+}
+/* left side */
+.inner.one{
+    height: 400px;
+}
+#meal_image{
+    height: 400px;
+}
+.reviews{
+    left: 20px;
+    top: 20px;
+    i{
+        color: gold;
+    }
+}
+
+.timing{
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+ /* right side */
+.icons  span{
+    background-color: #f1e0cc;
+    height: 48px;
+    width: 48px;
+    transition: 0.3s;
+    &:hover{
+        background-color: #f8d5ad;
+        cursor: pointer;
+    }
+}
+.nav-pills .nav-link{
+    transition: 0.3s;
+    &:hover{
+        color: rgb(41, 41, 41) !important;
+    }
+}
+.nav-pills .nav-link.active{
+    background-color: transparent;
+    position: relative;
+    color: var(--main_color) !important;
+    &::after{
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        left: 0;
+        bottom: -5px;
+        background-color: var(--main_color);
+    }
+}
+hr{
+    color: rgb(133, 133, 133);
+}
+.li_num_circle{
+    color: white;
+    width: 30px;
+    height: 30px;
+    background-color: var(--main_color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.li_num_square{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    width: 50px;
+    height: 50px;
+    background-color: var(--main_color);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.inbody{
+    width: 50px;
+    height: 50px;
+}
+#pills_nutrition,
+#pills-instructions,
+#pills-tips,
+#pills-ingredients
+{
+    max-height: 300px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+button.try{ 
+
+    transition: 0.3s;
+    &:hover{
+        transform: scale(1.1);
+    background: linear-gradient(to left, #E7000A, #E7000A);
+    }
+}
